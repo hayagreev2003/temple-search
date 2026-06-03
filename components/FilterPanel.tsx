@@ -20,7 +20,7 @@ interface FilterPanelProps {
 }
 
 const POPULARITY_OPTIONS = ["High", "Medium", "Low"] as const
-const TIMING_OPTIONS = ["Morning", "All Day"] as const
+// const TIMING_OPTIONS = ["Morning", "All Day"] as const  // timing filter hidden
 
 export function FilterPanel({
   filters,
@@ -86,7 +86,7 @@ export function FilterPanel({
         </Select>
       </div>
 
-      {/* Timing */}
+      {/* Timing filter — hidden, low value-add
       <div className="flex flex-col gap-1 min-w-[140px]">
         <label className="text-xs font-medium text-stone-500 uppercase tracking-wide">Timing</label>
         <Select value={filters.timing} onValueChange={(v) => updateFilter("timing", (v ?? "") as FilterState["timing"])}>
@@ -101,6 +101,7 @@ export function FilterPanel({
           </SelectContent>
         </Select>
       </div>
+      */}
 
       {/* Min Rating */}
       <div className="flex flex-col gap-2 min-w-[160px]">
